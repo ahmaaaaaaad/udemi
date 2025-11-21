@@ -1,0 +1,13 @@
+.category-section {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+}
+
+.category-item {
+  padding: 10px 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  white-space: nowrap;
+}

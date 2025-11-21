@@ -1,0 +1,21 @@
+.course-section {
+  padding: 30px;
+}
+
+.course-section h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.course-grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+}
+
+.course-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  width: 230px;
+  border-radius: 5px;
+}
